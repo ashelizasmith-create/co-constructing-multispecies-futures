@@ -1,5 +1,7 @@
 # Release checklist
 
+> **Historical checklist for v0.1.2.** The status below reflects preparation for the 29 November 2026 release. For the current **Co-Constructing Realities** development version, see [Versioning](VERSIONING.md).
+
 This checklist covers current source version **0.1.2**, with **0.1.0** and **0.1.1** preserved. Public-deployment checks below identify the exact baseline verified. It separates completed preparation from publication steps that still require verification. An unchecked item is not a claim that it has failed.
 
 ## Source preparation

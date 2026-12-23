@@ -8,7 +8,7 @@ On **20 October 2026**, Ash reported applying the prepared text to Indexhibit, t
 
 ## Install the complete approved layout
 
-Use **`Co-Constructing_Multispecies_Futures_Indexhibit_Complete_v0.1.txt`** for the approved layout in one file. Copy the full content into the exhibit text/source editor, replacing the exhibit text after keeping a copy of any edits you wish to retain. Keep the native card-image gallery and its settings. The three practice photographs are included through hosted URLs; no uploads are required.
+Use **`Co-Constructing_Multispecies_Futures_Indexhibit.txt`** for the complete layout with the current project name. The versioned v0.1 copy retains the original title. Copy the full content into the exhibit text/source editor, replacing the exhibit text after keeping a copy of any edits you wish to retain. Keep the native card-image gallery and its settings. The three practice photographs are included through hosted URLs; no uploads are required.
 
 This complete fragment already contains the Quick Links and Images blocks. Install it once; do not also paste the older component inserts. It excludes the preview sidebar, status banner, footer, and native tabletop photograph. The canonical unversioned HTML/TXT files now match Complete v0.1.
 
@@ -51,7 +51,7 @@ See `Co-Constructing_Multispecies_Futures_Indexhibit_Images_README.txt` for curr
 - `Co-Constructing_Multispecies_Futures_Indexhibit_Images_README.txt`: placement instructions, credits, source URLs, and image sizes.
 - `Co-Constructing_Multispecies_Futures_Indexhibit_Images_v0.1.zip`: the insert, instructions, and unchanged copies of the three images in `images/`.
 
-- `Co-Constructing_Multispecies_Futures_Indexhibit.html`: canonical complete exhibit text, matching Complete v0.1 with introduction, quick links, photographs, context, and credits.
+- `Co-Constructing_Multispecies_Futures_Indexhibit.html`: canonical complete exhibit text, based on Complete v0.1 with the current title, introduction, quick links, photographs, context, and credits.
 - `Co-Constructing_Multispecies_Futures_Indexhibit.txt`: the identical fragment in a plain-text file for copying.
 - [Preview page](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/indexhibit-preview.html): a clearly labeled proposed layout with quick links before the photographs, prepared exhibit text, and local assets. It does not verify or reproduce Ash's latest live edits.
 
@@ -59,7 +59,7 @@ See `Co-Constructing_Multispecies_Futures_Indexhibit_Images_README.txt` for curr
 
 Ash reports completing the earlier text update. The additive instructions above preserve those edits. Use the refreshed full-text option only when intentionally replacing the exhibit text; do not also add the Quick Links insert.
 
-1. Open the existing **Co-Constructing Multispecies Futures** exhibit in Indexhibit. Keep a copy of the current exhibit text so it can be restored.
+1. Open the existing **Co-Constructing Realities** exhibit in Indexhibit. Keep a copy of the current exhibit text so it can be restored.
 2. Open the fragment as source text. Copy the complete fragment, including its scoped `<style>` block. Do not copy the preview page's sidebar, document shell, or image.
 3. In the exhibit text/source editor, replace the intended exhibit text with the fragment. This is an HTML fragment, so it belongs in the exhibit text rather than the site's global template. Both the Quick Links and three-photo image blocks are already included; do not add them again.
 4. Preserve the exhibit's existing image, image order, width, and gallery settings. Do not import or upload the image again.
@@ -93,7 +93,7 @@ Each HTML/TXT pair is identical. The `data-ccmf-path` values preserve toolkit de
 
 ## Content and status
 
-The fragment uses **Co-Constructing Multispecies Futures** as the project name, with **Card Deck** and **Interactive Tool** as the formats. It follows the supplied chapter's embodied-worldbuilding framing and credits both *The Thing From The Future* and *Rehearsing Realities* as the deck's foundations.
+The fragment uses **Co-Constructing Realities** as the project name, with **Card Deck** and **Interactive Tool** as the formats. It follows the supplied chapter's embodied-worldbuilding framing and credits both *The Thing From The Future* and *Rehearsing Realities* as the deck's foundations.
 
 The chapter is described as forthcoming in *Strategic Handbook of Worldbuilding* (Routledge), using the project owner's supplied publication metadata. It is not yet public. Editors, publication year, pages, DOI, and public URL remain unspecified; the manuscript is not included. The current Interactive Tool label is **v0.1.2 · Development edition**.
 

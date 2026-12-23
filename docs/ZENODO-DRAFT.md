@@ -1,5 +1,7 @@
 # Zenodo release draft
 
+> **Historical archival draft for v0.1.2.** The status below reflects preparation for the 29 November 2026 release. For the current **Co-Constructing Realities** development version, see [Versioning](VERSIONING.md).
+
 **Status: preparation draft.** This is editable deposit copy, not a published record or a finalized attribution statement. The current source version is **0.1.2**, with [prepared release notes](RELEASE-NOTES-v0.1.2.md); **0.1.0** and **0.1.1** remain preserved. The [public website](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/) is verified live at 0.1.2, and the hosted standalone HTML matches current source exactly. The displayed citation is correct. The citation-selection/manual-copy improvement is deployed and verified: all 189 reference characters are selected and the live page reports “Citation copied.” The [saved v0.1.2 release draft](https://github.com/ashelizasmith-create/co-constructing-multispecies-futures/releases) now has the 0.1.2 title, intended tag, and body; API verification identifies release `418649128` as `draft: true` with `published_at: null`. It remains unpublished pending the formal creator roster. No release tag, archival publication date, or DOI is claimed here. GitHub–Zenodo integration is enabled for this repository and reported “Repository synced successfully”; it is the chosen archival route, with no GitHub release or Zenodo record yet published.
 
 ## Proposed title

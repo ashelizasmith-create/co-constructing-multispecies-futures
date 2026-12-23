@@ -1,5 +1,7 @@
 # Publishing
 
+> **Historical deployment record for v0.1.2.** The status below reflects preparation for the 29 November 2026 release. For the current **Co-Constructing Realities** development version, see [Versioning](VERSIONING.md).
+
 ## Where each part lives
 
 | Destination | Purpose |

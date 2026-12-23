@@ -79,7 +79,7 @@ def build(uploads, audit):
             out_page = len(selected) + 1
             selected.insert_pdf(original, from_page=card["front_page"]-1, to_page=card["back_page"]-1)
             mapping.append({"card_id": card["id"], "original_front": card["front_page"], "selected_front": out_page})
-    selected.set_metadata({"title": "Co-Constructing Multispecies Futures - General Cards (working selection)",
+    selected.set_metadata({"title": "Co-Constructing Realities - General Cards (working selection)",
                            "subject": "94 original general-purpose cards, preserving paired fronts and backs and print geometry"})
     general_pdf = site / "downloads/Multispecies_Futures_General_Cards.pdf"
     selected.save(general_pdf, garbage=4, deflate=True)

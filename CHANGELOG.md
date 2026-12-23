@@ -1,10 +1,16 @@
 # Changelog
 
-This file records changes to **Co-Constructing Multispecies Futures**, with **Card Deck** and **Interactive Tool** as its two formats. Numbered standalone downloads preserve reviewed tool versions, while the stable online path serves the current version. See [versioning](docs/VERSIONING.md).
+This file records changes to **Co-Constructing Realities**, with **Card Deck** and **Interactive Tool** as its two formats. Numbered standalone downloads preserve reviewed tool versions, while the stable online path serves the current version. See [versioning](docs/VERSIONING.md).
+
+## 0.1.3 — Co-Constructing Realities · 23 December 2026
+
+- The website, Interactive Tool, citation, session exports and home-print sheets now use **Co-Constructing Realities**. The repository and website addresses are unchanged.
+- The standalone [Interactive Tool v0.1.3](site/downloads/Co-Constructing_Realities_Interactive_v0.1.3.html) and [Community Preparation v0.2.1](site/downloads/Co-Constructing_Realities_Community_Preparation_v0.2.1.html) use the new title. Previous downloads still work.
+- The original card artwork, facilitator transcripts, prompt bank and workshop titles are preserved. Earlier editions retain the name *Co-Constructing Multispecies Futures*.
 
 ## 0.1.2 — Examples, facilitation, and publication context
 
-**Status:** version 0.1.2 is verified live on GitHub Pages, with its matching numbered HTML download. The [saved v0.1.2 release draft](https://github.com/ashelizasmith-create/co-constructing-multispecies-futures/releases), ID `418649128`, remains unpublished (`draft: true`, `published_at: null`), with no release tag or Zenodo DOI. The last verified private preview remains v4.
+The [v0.1.2 GitHub release](https://github.com/ashelizasmith-create/co-constructing-multispecies-futures/releases/tag/v0.1.2) announced the new title on 29 November 2026. The following notes describe the original development edition.
 
 - Adds the owner-confirmed *Strategic Handbook of Worldbuilding* / Routledge publication context to the forthcoming chapter reference, including the Interactive Tool credits. The chapter remains unpublished; missing bibliographic details stay unspecified.
 - Adds a 25-image Examples collection with captions, source context, credits, image descriptions, and reuse information. It includes all three owner-authorized manuscript figures, MuMu, The Middle, workshops and robotic practice, and six teaching images; the full manuscript remains private.

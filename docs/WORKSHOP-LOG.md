@@ -1,6 +1,6 @@
 # Keeping the workshop log
 
-Keep the running record in [`site/data/workshops.json`](../site/data/workshops.json). This is the single editable source for workshops, development contexts, presentations, and related embodied practice around **Co-Constructing Multispecies Futures**.
+Keep the running record in [`site/data/workshops.json`](../site/data/workshops.json). This is the single editable source for workshops, development contexts, presentations, and related embodied practice around **Co-Constructing Realities**. Keep workshop titles as they appeared at the time of each event.
 
 The [public history page](../site/workshops.html) presents that record. [`site/data/workshops.csv`](../site/data/workshops.csv) is a generated download for reading in a spreadsheet or sharing with collaborators. Edit the JSON source, then regenerate those two views. Edits made directly to the CSV or the generated entries in the HTML page will be replaced by the next export.
 

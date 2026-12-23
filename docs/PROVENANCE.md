@@ -60,16 +60,18 @@ The home-print editions impose the same 94 selected cards onto ordinary paper. T
 
 | Filename in `site/downloads/` | Paper and method | PDF pages / physical sheets | Cards per sheet |
 | --- | --- | --- | ---: |
-| `Multispecies_Futures_Home_Print_Letter_Fold.pdf` | US Letter, single-sided fold | 32 / 32 | 3 |
-| `Multispecies_Futures_Home_Print_A4_Fold.pdf` | A4, single-sided fold | 32 / 32 | 3 |
-| `Multispecies_Futures_Home_Print_Letter_Duplex.pdf` | US Letter, duplex | 32 / 16 | 6 |
-| `Multispecies_Futures_Home_Print_A4_Duplex.pdf` | A4, duplex | 32 / 16 | 6 |
+| `Co-Constructing_Realities_Home_Print_Letter_Fold.pdf` | US Letter, single-sided fold | 32 / 32 | 3 |
+| `Co-Constructing_Realities_Home_Print_A4_Fold.pdf` | A4, single-sided fold | 32 / 32 | 3 |
+| `Co-Constructing_Realities_Home_Print_Letter_Duplex.pdf` | US Letter, duplex | 32 / 16 | 6 |
+| `Co-Constructing_Realities_Home_Print_A4_Duplex.pdf` | A4, duplex | 32 / 16 | 6 |
 
 All use actual-size printing at 100%. Duplex layouts are portrait and require long-edge flipping; fronts and backs remain adjacent in the PDF, so any instruction sheet must be printed separately. Single-sided layouts pair each front and back in a strip for cutting, folding with printed faces outward, and gluing. The final sheets include unused positions because 94 is not divisible by three or six.
 
+The Co-Constructing Realities layouts update the sheet headings and PDF titles. The earlier downloads remain available under their original filenames.
+
 The [home-print manifest](../site/data/home-print-manifest.json) records source checksums, final file checksums and sizes, and the card placements used for geometry, coverage, and front/back pairing checks.
 
-Digital layout checks do not establish physical printer registration. Separate one-page instruction files are `Multispecies_Futures_Home_Print_Letter_Instructions.pdf` and `Multispecies_Futures_Home_Print_A4_Instructions.pdf`. Each includes a 72-point / 1-inch calibration square. Print the matching instructions and test a first sheet or duplex pair before a full run. A physical print proof has not been performed in this preparation environment.
+Digital layout checks do not establish physical printer registration. Separate one-page instruction files are `Co-Constructing_Realities_Home_Print_Letter_Instructions.pdf` and `Co-Constructing_Realities_Home_Print_A4_Instructions.pdf`. Each includes a 72-point / 1-inch calibration square. Print the matching instructions and test a first sheet or duplex pair before a full run. A physical print proof has not been performed in this preparation environment.
 
 ## SHA-256 checksums
 
@@ -91,7 +93,7 @@ The supplied working document has six tabs: Narrative; Epistemic; Pivot Cards (M
 
 Additional workshop guides describe the general method as collective worldbuilding, prototyping, and rehearsal. The 2026 FoodID and Nordic table guides identify the team as Ash Smith, Sam Bendix, and Julia McQuillan. The general guide uses Ash Eliza Smith and describes the three team members' roles. The exact release attribution is recorded for review in [ZENODO-DRAFT.md](ZENODO-DRAFT.md).
 
-The separate document **“Futuring Speculative Design Co-Creation Guidelines and Card Deck”** was reviewed across all 23 tabs. Its **“One-Page over view of Speculative Devices Co-Creat”** tab (`t.vblnmf94gpxa`) uses the current project title and describes Invitation → Prototyping → Rehearsal, with Ash Eliza Smith, Sam Bendix, and Julia McQuillan as the team. This working guide supplies additional context; the project owner's later manuscript remains authoritative for the public methodological framing.
+The separate document **“Futuring Speculative Design Co-Creation Guidelines and Card Deck”** was reviewed across all 23 tabs. Its **“One-Page over view of Speculative Devices Co-Creat”** tab (`t.vblnmf94gpxa`) uses the former title *Co-Constructing Multispecies Futures* and describes Invitation → Prototyping → Rehearsal, with Ash Eliza Smith, Sam Bendix, and Julia McQuillan as the team. This working guide supplies additional context; the project owner's later manuscript remains authoritative for the public methodological framing.
 
 The FoodID tab **“hand out teachers FoodID 2026”** (`t.hb8osc4uuibs`) gives a specific workshop recipe. Participants recall a pleasant sensory food memory from ages four to seven and share only as comfortable, imagine a food-system dream in 2046, and create a blank-card “What if, in 2046…” prompt. Each group then selects one Narrative: Constructions, one Speculation, and one Affect card; self-authored fantasy cards can supply the speculation prompt. Groups compose a two- or three-sentence sensory story set in 2046 and write it on sticky paper to share. The dated workshop context is June 22–23, 2026. Although introductory timing language varies, the activities consistently name 2046. This contextual recipe does not establish the only way to use the toolkit, and the three embodied approaches come from the manuscript rather than this handout.
 
@@ -125,23 +127,26 @@ The project owner supplied `futures_machinenew.html`. Its original bytes are pre
 | SHA-256 | `6dbd640be639547ff62324d8590faef132b7583b5f3d0b59735a54fdfc18c930` |
 | HTML page title | Co-Creating Multispecies Worlds |
 | Title within source credit paragraph | Co-Constructing Multispecies Worlds |
-| Umbrella project / repository title | Co-Constructing Multispecies Futures |
+| Project title at import | Co-Constructing Multispecies Futures |
 
-The imported source retains its original bytes and internal titles under its new descriptive filename. Its supplied filename is recorded above and in the filename map. At the project owner's request, the active project is titled **Co-Constructing Multispecies Futures**, with **Card Deck** and **Interactive Tool** as its two format labels. The current Interactive Tool path is `site/interactive.html`; the earlier working path `site/futures-machine.html` has been replaced. This naming change does not alter the preserved original bytes or credit names.
+The imported source retains its original bytes and internal titles under its new descriptive filename. Its supplied filename is recorded above and in the filename map. The project now goes by **Co-Constructing Realities** (CoCo Realities). Its two formats are **Card Deck** and **Interactive Tool**. The current Interactive Tool path is `site/interactive.html`; the earlier working path `site/futures-machine.html` has been replaced. This naming change does not alter the preserved original bytes or credit names.
 
 The original's default bank contains 84 options across nine layers: Spatial (10), Temporal (10), Affect (10), Voice (8), Form (10), Collaborator (8), Pivot (8), Speculation (10), and Sensing (10). This is an **adapted bank**, separate from the 94 physical cards in the general selection and the 122 paired cards in the full original deck.
 
 The source supplies spatial/temporal defaults, optional layers, a lever-based draw, locks, custom text, Tell it / Now: try it areas, and local microphone-recording code. The integrated version adds current-slip and notes export as text or JSON and printing of the current slip and notes. JSON includes the current prompts, active layers and locks, adapted prompt bank, and embodied prompt. It is not a saved session history or an import system. Edits and recordings remain in the page session; users must download what they want to keep, with audio downloaded separately. No participant stories or recordings are uploaded by the app.
 
-The original and integrated copies remain separately identifiable. The preserved original's checksum was verified against the supplied file. **0.1.0** is the first tracked development version; its snapshot remains unchanged. **0.1.1** preserves navigation, orientation, and citation improvements. **0.1.2** is the current source and adds the confirmed book metadata and an Examples navigation link. All three snapshots are retained in `site/downloads/`.
+The original and integrated copies remain separately identifiable. The preserved original's checksum was verified against the supplied file. **0.1.0** is the first tracked development version; its snapshot remains unchanged. **0.1.1** preserves navigation, orientation, and citation improvements. **0.1.2** added the confirmed book metadata and an Examples navigation link. The GitHub release announced the new project name on 29 November 2026. **0.1.3** (23 December 2026) applies it to the Interactive Tool and session exports. All four snapshots are retained in `site/downloads/`.
 
 | Standalone snapshot | Bytes | SHA-256 |
 | --- | ---: | --- |
 | `Co-Constructing_Multispecies_Futures_Interactive_v0.1.0.html` | 55,421 | `5efdce2494d75c5f0c7e29a29ac6bd263d600a8a7a5378f28a8d5a8b40651254` |
 | `Co-Constructing_Multispecies_Futures_Interactive_v0.1.1.html` | 57,084 | `fbc104a5a43dcebbd5c4d014f1aec251b1c8bfc7eabe551fc3bced0797c72ef2` |
 | `Co-Constructing_Multispecies_Futures_Interactive_v0.1.2.html` | 57,290 | `0601ce6479e0144607a408f3edc77169e45ab559da7b2769adc4817b98d8c4bb` |
+| `Co-Constructing_Realities_Interactive_v0.1.3.html` | 57,224 | `c10f3d7300a31fe182248c442587aa72020e3c642d18110d7e107681ee328d71` |
 
-The 0.1.2 snapshot matches the current `site/interactive.html`. Its diff against 0.1.1 is limited to the version, two book-credit sentences, and the Examples navigation link; functional JavaScript is unchanged apart from `APP_VERSION`. The 0.1.0 and 0.1.1 snapshot checksums remain unchanged. Public deployment of 0.1.2 still requires verification. Baseline draw, hold, prompt editing, modal keyboard, and image-decoding checks are recorded in the changelog. The 0.1.1 browser check verified the homepage-to-citation path, exact clipboard citation, and the app's five-item navigation with a current-page label; other toolkit pages open in a new tab from the app to preserve the session. The private preview deployment was verified on October 20, 2026. Real microphone recording and physical printer registration remain untested.
+The 0.1.3 snapshot matches `site/interactive.html`. The three earlier snapshots retain their original checksums.
+
+The 0.1.2 update changed the version, two book-credit sentences, and the Examples navigation link. Its only functional JavaScript change was `APP_VERSION`. The [publishing record](PUBLISHING.md) documents deployment checks for 0.1.2. Baseline draw, hold, prompt editing, modal keyboard, and image-decoding checks are recorded in the changelog. The 0.1.1 browser check verified the homepage-to-citation path, exact clipboard citation, and the app's five-item navigation with a current-page label; other toolkit pages open in a new tab from the app to preserve the session. The private preview deployment was verified on October 20, 2026. Real microphone recording and physical printer registration remain untested.
 
 Integration and usability changes preserve source credit names; the manuscript-informed overview adds the fuller methodological context. See [VERSIONING.md](VERSIONING.md), the [changelog](../CHANGELOG.md), and the [0.1.2 release draft](RELEASE-NOTES-v0.1.2.md).
 
@@ -149,4 +154,4 @@ The supplied credit paragraph says:
 
 > Co-Constructing Multispecies Worlds was created by Ash Eliza Smith, developed in the Speculative Devices Lab with Julia McQuillan and Sam Bendix. This tool draws on that deck and a wider lineage of visionary card decks — including The Thing From The Future by Stuart Candy and Jeff Watson — and will continue to be developed and updated.
 
-This is direct attribution evidence from the supplied interactive file. It does not by itself settle the final creator order for a mixed-material Zenodo deposit. The release draft records the current integration changes and bounded test results; formal archival metadata remains pending.
+This paragraph records the credits as supplied. The [archival metadata](../.zenodo.json) lists the toolkit creators in release order.

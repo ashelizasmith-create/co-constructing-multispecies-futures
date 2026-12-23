@@ -1,4 +1,4 @@
-<!-- Co-Constructing Multispecies Futures: complete approved exhibit v0.1.
+<!-- Co-Constructing Realities: complete exhibit with updated toolkit title.
      Includes introduction, quick links, three credited photographs, and background.
      Install as one exhibit-text fragment; no separate inserts are needed.
      Existing exhibit: https://asheveryday.com/index.php/worldbuilding-community/co-constructing-multispecies-futures/
@@ -23,9 +23,9 @@
 @media(max-width:600px){#ccmf-exhibit h1{font-size:23px}#ccmf-exhibit .ccmf-intro{font-size:16px}}
 </style>
 <section id="ccmf-exhibit" aria-labelledby="ccmf-title">
-  <h1 id="ccmf-title">Co-Constructing Multispecies Futures</h1>
-  <p class="ccmf-intro">An evolving toolkit for imagining and rehearsing multispecies futures through chance, affect, storytelling, and embodied play.</p>
-<!-- Co-Constructing Multispecies Futures · quick links v0.1.
+  <h1 id="ccmf-title">Co-Constructing Realities</h1>
+  <p class="ccmf-intro">A card deck and interactive tool for more-than-human worldbuilding through chance, storytelling, and embodied play.</p>
+<!-- Co-Constructing Realities · quick links v0.1.
 This navigation is already included in the complete exhibit.
 -->
 <style>
@@ -55,7 +55,7 @@ This navigation is already included in the complete exhibit.
   </div>
 </nav>
 
-<!-- Co-Constructing Multispecies Futures · image insert v0.1.
+<!-- Co-Constructing Realities · image insert v0.1.
 These photographs are already included in the complete exhibit.
 It uses hosted image copies; no image upload is required. Keep the existing card image in the native gallery.
 -->
@@ -119,5 +119,5 @@ It uses hosted image copies; no image upload is required. Keep the existing card
     <li>Smith, A. E., Leadabrand, M., Lichtman, D., Bendix, S., PytlikZillig, L. M., &amp; McQuillan, J. (in press). Rehearsing realities: A dramaturgy for co-creating preferable futures. <em>TDR/The Drama Review</em>.</li>
   </ul>
   <p class="ccmf-small">Created by Ash Eliza Smith, developed in the Speculative Devices Lab with Julia McQuillan and Sam Bendix. Chapter and framework authorship are distinct from the credits for the toolkit and its workshop activities.</p>
-  <p class="ccmf-small ccmf-meta">Interactive Tool v0.1.2 · Development edition<br>Previous numbered versions will be retained as the project develops.</p>
+  <p class="ccmf-small ccmf-meta">Interactive Tool v0.1.3 · Development edition<br>Previous numbered versions will be retained as the project develops.</p>
 </section>

@@ -17,7 +17,7 @@
   "physical_printer_test": "Not performed. Print one test sheet before the complete deck.",
   "automated_checks": [
     {
-      "filename": "Multispecies_Futures_Home_Print_Letter_Fold.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_Letter_Fold.pdf",
       "geometry": "passed",
       "unique_fronts": 94,
       "unique_backs": 94,
@@ -25,7 +25,7 @@
       "source_artwork": "vector import, no mirrored glyphs"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_Letter_Duplex.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_Letter_Duplex.pdf",
       "geometry": "passed",
       "unique_fronts": 94,
       "unique_backs": 94,
@@ -33,12 +33,12 @@
       "source_artwork": "vector import, no mirrored glyphs"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_Letter_Instructions.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_Letter_Instructions.pdf",
       "geometry": "passed",
       "calibration": "72 x 72 pt"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_A4_Fold.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_A4_Fold.pdf",
       "geometry": "passed",
       "unique_fronts": 94,
       "unique_backs": 94,
@@ -46,7 +46,7 @@
       "source_artwork": "vector import, no mirrored glyphs"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_A4_Duplex.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_A4_Duplex.pdf",
       "geometry": "passed",
       "unique_fronts": 94,
       "unique_backs": 94,
@@ -54,14 +54,14 @@
       "source_artwork": "vector import, no mirrored glyphs"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_A4_Instructions.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_A4_Instructions.pdf",
       "geometry": "passed",
       "calibration": "72 x 72 pt"
     }
   ],
   "downloads": [
     {
-      "filename": "Multispecies_Futures_Home_Print_Letter_Fold.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_Letter_Fold.pdf",
       "paper": "Letter",
       "method": "fold",
       "page_count": 32,
@@ -2178,11 +2178,11 @@
           "blank_pair_slots": 2
         }
       ],
-      "bytes": 173930,
-      "sha256": "80accd5d8dbd0ca7a43b36c9d09f994f53c3545484964257b2bafb11b60c919b"
+      "bytes": 173612,
+      "sha256": "8d76fd5e5b44b0a93f3c1205248e235e6dd8fb99bc28aed8e5b694fe02c9d807"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_Letter_Duplex.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_Letter_Duplex.pdf",
       "paper": "Letter",
       "method": "duplex",
       "page_count": 32,
@@ -5273,11 +5273,11 @@
           "blank_card_slots": 2
         }
       ],
-      "bytes": 182270,
-      "sha256": "a071ab02579119cb1a7143324501975a173f37dd7497150e91d4372f421e8921"
+      "bytes": 181952,
+      "sha256": "98323b7d74151d9bb53c3129d67c1f68dc36c6111729adf8b95ac10831c4efbb"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_Letter_Instructions.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_Letter_Instructions.pdf",
       "paper": "Letter",
       "method": "instructions",
       "page_count": 1,
@@ -5286,11 +5286,11 @@
         72,
         72
       ],
-      "bytes": 2364,
-      "sha256": "74c41c1a94f9699074d91616e01fccf8b6016a5e9a3fdd31518c9500c3e6a651"
+      "bytes": 2348,
+      "sha256": "7c90598bed41db330f597eeb5667a6008c9ed02c3b4411774e9e8e4f2bcdf0da"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_A4_Fold.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_A4_Fold.pdf",
       "paper": "A4",
       "method": "fold",
       "page_count": 32,
@@ -7407,11 +7407,11 @@
           "blank_pair_slots": 2
         }
       ],
-      "bytes": 177519,
-      "sha256": "ca57e416f9a6a554330e82e6dc823c1727b92104bf0adefaae597788a84a5436"
+      "bytes": 177189,
+      "sha256": "a078185cf6fd512190a38d722f92c64d6bdc6eb55227211dc3aae2f6d3c779cf"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_A4_Duplex.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_A4_Duplex.pdf",
       "paper": "A4",
       "method": "duplex",
       "page_count": 32,
@@ -10502,11 +10502,11 @@
           "blank_card_slots": 2
         }
       ],
-      "bytes": 186182,
-      "sha256": "02c08742cb8886ebd176b08c210f38a91ed2818540ef95655ea27ad0b38666f2"
+      "bytes": 185852,
+      "sha256": "9657ce4d5b2617073b1c838837e3017ec239e95c38f678b408634d6c4ddc1293"
     },
     {
-      "filename": "Multispecies_Futures_Home_Print_A4_Instructions.pdf",
+      "filename": "Co-Constructing_Realities_Home_Print_A4_Instructions.pdf",
       "paper": "A4",
       "method": "instructions",
       "page_count": 1,
@@ -10515,8 +10515,8 @@
         72,
         72
       ],
-      "bytes": 2406,
-      "sha256": "b9fb12c0da188a1843fe266cbe3cf7c128af0ac3f0cfe5547cba881651896cef"
+      "bytes": 2391,
+      "sha256": "9df4f4f64143e09a6d7202da3e823c440852e2f75056653efc39915038198c18"
     }
   ]
 }

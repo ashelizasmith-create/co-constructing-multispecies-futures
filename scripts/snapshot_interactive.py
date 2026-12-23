@@ -24,9 +24,9 @@ import re
 import sys
 
 
-PROJECT_NAME = "Co-Constructing Multispecies Futures"
+PROJECT_NAME = "Co-Constructing Realities"
 TOOL_LABEL = "Interactive Tool"
-FILE_STEM = "Co-Constructing_Multispecies_Futures_Interactive"
+FILE_STEM = "Co-Constructing_Realities_Interactive"
 VERSION_PATTERN = r"(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)"
 
 
@@ -121,7 +121,7 @@ def validated_source(root: Path) -> tuple[dict, bytes, Path]:
 
     export_pattern = r"^\s*const\s+EXPORT_BASENAME\s*=\s*`([^`]+)`\s*;"
     export_names = re.findall(export_pattern, source, flags=re.MULTILINE)
-    expected_export = "Co-Constructing_Multispecies_Futures_Session_v${APP_VERSION}"
+    expected_export = "Co-Constructing_Realities_Session_v${APP_VERSION}"
     if export_names != [expected_export]:
         raise SnapshotError("Session export filenames must use the project name and APP_VERSION.")
 

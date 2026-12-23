@@ -1,7 +1,7 @@
 {
-  "project": "Co-Constructing Multispecies Futures",
-  "updated": "2026-10-20",
-  "version": "0.1.2",
+  "project": "Co-Constructing Realities",
+  "updated": "2026-12-23",
+  "version": "0.1.3",
   "scope": "Images from Performing the What-If and related embodied, performance, workshop, and teaching practice. Individual captions establish context; inclusion does not imply card-deck use in every example.",
   "processing": "Web copies preserve the full frame and aspect ratio, with no enlargement. Photographs have a maximum side of 1600 pixels; the text-heavy framework table retains native dimensions. Original source files are retained separately.",
   "examples": [
@@ -365,7 +365,7 @@
       "source_sha256": "186dcd603bcf514239078aa8f309225d44d33647a631cc2589850242383ba3c3",
       "image_sha256": "d6725c54a427a7e739fff0e9332fb8f5861c2419ae18380ac046f9ad15bc148f",
       "source_url": "https://asheveryday.com/index.php/worldbuilding-community/co-constructing-multispecies-futures/",
-      "source_label": "Co-Constructing Multispecies Futures · project documentation",
+      "source_label": "Co-Constructing Realities · project documentation",
       "display_permission": "Project owner authorized use in this toolkit collection on 20 October 2026.",
       "reuse_license": "Not separately specified for this image; retain the stated credits and consult the linked source for reuse."
     },

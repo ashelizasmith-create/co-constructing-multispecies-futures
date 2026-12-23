@@ -1,6 +1,8 @@
-# Co-Constructing Multispecies Futures
+# Co-Constructing Realities
 
-An evolving toolkit for imagining and rehearsing multispecies futures through chance, affect, storytelling, and embodied play. Available as a **Card Deck** and **Interactive Tool**.
+A **Card Deck** and **Interactive Tool** for more-than-human worldbuilding through chance, storytelling, and embodied play.
+
+Earlier editions of *Co-Constructing Realities* (CoCo Realities) appear under the title *Co-Constructing Multispecies Futures*. The website and repository keep their existing addresses so links to those editions still work.
 
 [Website](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/) · [Interactive Tool](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/interactive.html) · [Print the cards](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/index.html#print) · [Facilitation guide](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/guide.html) · [How to cite](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/paper.html#cite) · [Workshop history](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/workshops.html) · [Versions](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/versions.html)
 
@@ -16,7 +18,7 @@ Use the toolkit across settings. Food-system, USDA, and precision livestock farm
 
 ### Use the Interactive Tool
 
-1. Open [the Interactive Tool online](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/interactive.html). To keep a standalone copy, use [the version-history download](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/versions.html#v0-1-2) or save [the version 0.1.2 HTML](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Multispecies_Futures_Interactive_v0.1.2.html) and open the saved file in a browser.
+1. Open [the Interactive Tool online](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/interactive.html). To keep a standalone copy, use [the version-history download](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/versions.html#v0-1-3) or save [the version 0.1.3 HTML](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Interactive_v0.1.3.html) and open the saved file in a browser.
 2. Begin with **Spatial** and **Temporal**. Pull to draw a combination, hold a result you want to keep, and add optional layers.
 3. Use **Tell it** to write, then **Now: try it** to take the scene into movement, attention, or rehearsal.
 4. Save your session slip and notes as text or JSON, or print them. Download voice recordings separately before closing or reloading the page.
@@ -50,8 +52,8 @@ For ordinary printers, choose a **home-print edition of the 94-card general sele
 
 | Paper | Single-sided fold | Duplex | Print guide |
 | --- | --- | --- | --- |
-| US Letter | [Letter fold PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Multispecies_Futures_Home_Print_Letter_Fold.pdf) · 32 sheets | [Letter duplex PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Multispecies_Futures_Home_Print_Letter_Duplex.pdf) · 16 sheets | [Letter instructions](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Multispecies_Futures_Home_Print_Letter_Instructions.pdf) |
-| A4 | [A4 fold PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Multispecies_Futures_Home_Print_A4_Fold.pdf) · 32 sheets | [A4 duplex PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Multispecies_Futures_Home_Print_A4_Duplex.pdf) · 16 sheets | [A4 instructions](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Multispecies_Futures_Home_Print_A4_Instructions.pdf) |
+| US Letter | [Letter fold PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Home_Print_Letter_Fold.pdf) · 32 sheets | [Letter duplex PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Home_Print_Letter_Duplex.pdf) · 16 sheets | [Letter instructions](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Home_Print_Letter_Instructions.pdf) |
+| A4 | [A4 fold PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Home_Print_A4_Fold.pdf) · 32 sheets | [A4 duplex PDF](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Home_Print_A4_Duplex.pdf) · 16 sheets | [A4 instructions](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Home_Print_A4_Instructions.pdf) |
 
 Print at **Actual size / 100%** on the matching paper size. Turn off Fit, Shrink, Multiple pages per sheet, and Booklet settings. Finished cards measure **3.5 × 2.5 inches**.
 
@@ -83,7 +85,7 @@ See the [printable use guide](https://ashelizasmith-create.github.io/co-construc
 
 The [Examples page](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/examples.html) brings together **25 images** with source context, captions, credits, and image descriptions: all three owner-authorized manuscript figures, MuMu, The Middle, workshop and robotic practice, and six teaching images. These document related practices as well as card sessions; inclusion does not establish that the deck was used in every image. The homepage now uses photographs and card previews to make the routes into the tool, printing, and facilitation easier to recognize. The expanded guide presents eight original instruction-card images with their text and links to the complete 18-card sequence.
 
-A separate [community preparation preview](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Multispecies_Futures_Community_Preparation_v0.2.0.html), labeled **0.2.0 draft**, prepares images, captions, credits, and reflection locally for download. This version adds routes for planning a workshop or asking for facilitation help without an image; the original v0.1.0 preparation download is preserved unchanged. Plans can use an approximate place and an exploratory date; reply details stay private, with a separate opt-in for public workshop listing. The preview does **not** upload, receive, review, or publish submissions. Its [source notes and form specification](integrations/community/README.md) describe the intake to connect; no form account or submission endpoint is configured.
+A separate [community preparation preview](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/downloads/Co-Constructing_Realities_Community_Preparation_v0.2.1.html), labeled **0.2.1 draft**, prepares images, captions, credits, and reflection locally for download. You can also plan a workshop or ask for facilitation help without an image. The v0.1.0 and v0.2.0 downloads remain available. Plans can use an approximate place and an exploratory date; reply details stay private, with a separate opt-in for public workshop listing. The preview does **not** upload, receive, review, or publish submissions. Its [source notes and form specification](integrations/community/README.md) describe the intake to connect; no form account or submission endpoint is configured.
 
 ## Repository structure
 
@@ -104,7 +106,7 @@ A separate [community preparation preview](https://ashelizasmith-create.github.i
 | `scripts/` | Asset preparation, home-print generation, workshop-log exports, and guarded interactive snapshots. |
 | `docs/` | Provenance, versioning, publishing guidance, release checklist, and draft archival metadata. |
 | `integrations/indexhibit/` | Ready-to-paste exhibit content and installation notes for the existing portfolio page. |
-| `integrations/community/` | Local community-preparation draft v0.2.0, downloadable media/notes packages, planned workshop/help routes, and an unconfigured form specification. |
+| `integrations/community/` | Local community-preparation draft v0.2.1, downloadable media/notes packages, planned workshop/help routes, and an unconfigured form specification. |
 | `.github/workflows/pages.yml` | GitHub Actions deployment of `site/` to the verified public website. |
 | `VERSION`, `site/version.json` | Current development version information. |
 
@@ -112,11 +114,11 @@ Original repository PDFs, the workshop image, and the imported interactive sourc
 
 ## Versions and changelog
 
-The current source version is **0.1.2**, with a 25-image Examples collection, a visually guided homepage, original instruction-card guidance, confirmed book metadata, clearer source filenames, and a 26-entry workshop log maintained from one JSON source. It also includes the separately versioned **0.2.0 local community preparation preview**, with its original 0.1.0 download preserved. The **0.1.0** and **0.1.1** Interactive Tool downloads remain preserved. Fixes advance the patch number; features or new prompt layers advance the minor number, such as **0.2.0**. **1.0.0** will be a deliberate stable release.
+The current development version is **0.1.3**. The Interactive Tool, session exports, website and home-print sheets now use **Co-Constructing Realities**. The prompts and card artwork are unchanged. The numbered 0.1.0, 0.1.1 and 0.1.2 Interactive Tool downloads preserve the earlier title. The community preparation preview has its own version number, **0.2.1**.
 
-See [version history](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/versions.html), the [changelog](CHANGELOG.md), and the [versioning policy](docs/VERSIONING.md). After browser QA, the snapshot command preserves the reviewed HTML and refuses to replace different contents under an existing version number. Selected releases can be archived in Zenodo; routine commits do not require a new DOI. Current verification and publication status is recorded in the [release checklist](docs/RELEASE-CHECKLIST.md).
+See [version history](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/versions.html), the [changelog](CHANGELOG.md), and the [versioning policy](docs/VERSIONING.md). After browser QA, the snapshot command preserves the reviewed HTML and refuses to replace different contents under an existing version number. Selected releases can be archived in Zenodo; routine commits do not require a new DOI.
 
-The [public website](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/) is verified live at **0.1.2** through [Pages workflow 39481709085](https://github.com/ashelizasmith-create/co-constructing-multispecies-futures/actions/runs/39481709085), from commit `fa792bf5972b1b853fa1aa1a5307b7db36a58a2d`. The citation button selects all 189 reference characters and reports “Citation copied.” on the live page. The hosted 57,290-byte Interactive Tool matches its preserved snapshot exactly. That deployment includes the two gallery-image repairs, the 26-entry history including Seabreeze Bop City, and Community Preparation v0.2.0 with workshop/help routes. Both repaired images now load publicly. All three intent links and the live Plan route’s default, privacy, and version controls passed checks; [publishing guidance](docs/PUBLISHING.md) records the bounded verification. The actual ZIP browser download remains unverified. The [saved v0.1.2 release draft](https://github.com/ashelizasmith-create/co-constructing-multispecies-futures/releases), release ID `418649128`, remains unpublished while the formal creator roster is settled. No release tag or Zenodo DOI has been created.
+The [v0.1.2 GitHub release](https://github.com/ashelizasmith-create/co-constructing-multispecies-futures/releases/tag/v0.1.2) announced the name change. Its archived files retain the original title.
 
 ## Paper and tools
 
@@ -143,13 +145,13 @@ These are the two foundations explicitly named for the deck and interactive site
 
 ### Citing the toolkit
 
-Use this interim title-first reference for the current development edition:
+Use this reference for the current development edition.
 
-> *Co-Constructing Multispecies Futures: Card Deck and Interactive Tool.* (2026). Version 0.1.2 (development edition). https://github.com/ashelizasmith-create/co-constructing-multispecies-futures
+> Smith, Ash Eliza, Samantha Bendix, and Julia McQuillan. 2026. Co-Constructing Realities: A Card Deck and Toolkit for More-than-Human Worldbuilding. Version 0.1.3 (development edition). https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/versions.html#v0-1-3
 
-The [About & cite page](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/paper.html#cite) provides a copyable reference and the separate chapter citation. The formal toolkit creator list is being confirmed. Narrative project credits are preserved below; framework and chapter authorship remain separate.
+The [About & cite page](https://ashelizasmith-create.github.io/co-constructing-multispecies-futures/paper.html#cite) provides a copyable reference and a separate citation for the chapter.
 
-Record the exact Interactive Tool version or Card Deck PDF edition used, along with the date of use. A numbered HTML download preserves the tool version; a session export preserves the prompts and notes made with it. GitHub–Zenodo integration is enabled for selected published releases. No toolkit DOI has been issued yet. Once an archival release exists, use its specific version DOI when citing that release. See the [Zenodo draft](docs/ZENODO-DRAFT.md) for the prepared archival metadata.
+Record the exact Interactive Tool version or Card Deck PDF edition you used, along with the date of use. A numbered HTML download preserves the tool version. A session export preserves the prompts and notes you made with it. For an archived release, cite its specific version DOI.
 
 ## Credits
 

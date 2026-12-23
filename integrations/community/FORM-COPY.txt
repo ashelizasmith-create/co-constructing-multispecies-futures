@@ -1,7 +1,7 @@
-CO-CONSTRUCTING MULTISPECIES FUTURES
+CO-CONSTRUCTING REALITIES
 Community intake form — copy and implementation specification
-Preparation prototype: v0.2.0
-Draft revision: workshop-intake-2026-10-20
+Preparation prototype: v0.2.1
+Draft revision: workshop-intake-2026-12-23
 
 STATUS
 Prepared form copy only. No Tally owner account, form, upload destination, or
@@ -17,7 +17,7 @@ FORM TITLE
 Share an example, plan a workshop, or ask for help
 
 INTRODUCTION
-What would you like to do with Co-Constructing Multispecies Futures? Share
+What would you like to do with Co-Constructing Realities? Share
 something you tried, let us know where you are considering a workshop, or ask
 for facilitation help. An unfinished experiment or an early question is welcome.
 
@@ -144,7 +144,7 @@ do not carry over to the workshop or help branches.
 12. Permission to display after review
     Key: permission_to_display
     Type: required checkbox; unchecked by default.
-    Label: I give the Co-Constructing Multispecies Futures project permission
+    Label: I give the Co-Constructing Realities project permission
     to display this contribution, its description, and the public details I
     supplied on the project's examples pages after review, with the public
     credit above. I understand that submitting does not guarantee publication.

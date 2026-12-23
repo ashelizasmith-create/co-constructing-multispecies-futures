@@ -78,7 +78,7 @@ def add_card(page, source, source_page, rect):
 
 
 def base_header(page, title, subtitle, settings):
-    label(page, 42, 31, "CO-CONSTRUCTING MULTISPECIES FUTURES", 8.1, True)
+    label(page, 42, 31, "CO-CONSTRUCTING REALITIES", 8.1, True)
     label(page, 42, 56, title, 20, True)
     label(page, 42, 74, subtitle, 8.7, color=MUTED)
     label(page, 42, 91, settings, 8.3, True)
@@ -87,7 +87,7 @@ def base_header(page, title, subtitle, settings):
 def save_pdf(doc, name, title, subject):
     target = OUTPUT / name
     doc.set_metadata({"title": title, "subject": subject,
-                      "creator": "Co-Constructing Multispecies Futures home-print layout",
+                      "creator": "Co-Constructing Realities home-print layout",
                       "keywords": "print and play, multispecies, home printing, cards"})
     doc.save(target, garbage=4, deflate=True, clean=True)
     return target
@@ -133,8 +133,8 @@ def build_fold(source, cards, paper, dimensions):
               "Finished cards: 3.5 x 2.5 in / 88.9 x 63.5 mm. Print one PDF page per sheet; do not use Fit.", 7.5, color=MUTED)
         pages.append({"pdf_page": sheet, "sheet": sheet, "placements": placements,
                       "blank_pair_slots": 3 - len(chosen)})
-    target = save_pdf(doc, f"Multispecies_Futures_Home_Print_{paper}_Fold.pdf",
-                      f"Multispecies Futures - {paper} - Single-sided fold-and-glue",
+    target = save_pdf(doc, f"Co-Constructing_Realities_Home_Print_{paper}_Fold.pdf",
+                      f"Co-Constructing Realities - {paper} - Single-sided fold-and-glue",
                       "94 general cards, unchanged original vector artwork, three front/back strips per sheet.")
     return {"filename": target.name, "paper": paper, "method": "fold",
             "page_count": len(doc), "physical_sheets": sheets, "card_count": len(cards),
@@ -184,8 +184,8 @@ def build_duplex(source, cards, paper, dimensions):
             label(page, 42, height - 43, footer, 7.5, color=MUTED)
             pages.append({"pdf_page": pdf_page, "sheet": sheet, "face": face,
                           "placements": placements, "blank_card_slots": 6 - len(chosen)})
-    target = save_pdf(doc, f"Multispecies_Futures_Home_Print_{paper}_Duplex.pdf",
-                      f"Multispecies Futures - {paper} - Long-edge duplex",
+    target = save_pdf(doc, f"Co-Constructing_Realities_Home_Print_{paper}_Duplex.pdf",
+                      f"Co-Constructing Realities - {paper} - Long-edge duplex",
                       "94 general cards; six cards per sheet; portrait long-edge duplex; paired front/back pages.")
     return {"filename": target.name, "paper": paper, "method": "duplex",
             "page_count": len(doc), "physical_sheets": sheets, "card_count": len(cards),
@@ -201,7 +201,7 @@ def build_instructions(paper, dimensions):
     doc = fitz.open()
     page = doc.new_page(width=width, height=height)
     left, right = 48, width - 48
-    label(page, left, 40, "CO-CONSTRUCTING MULTISPECIES FUTURES", 8.4, True)
+    label(page, left, 40, "CO-CONSTRUCTING REALITIES", 8.4, True)
     label(page, left, 74, "Make your card deck", 24, True)
     paragraph(page, fitz.Rect(left, 93, right, 132),
               "94 general cards. Original artwork, arranged for home printing. "
@@ -237,8 +237,8 @@ def build_instructions(paper, dimensions):
               "This calibration page is separate from the deck. It is not a cover sheet and "
               "should not be inserted into a duplex print job. Original prompts and artwork are unchanged.",
               8.2, color=MUTED)
-    target = save_pdf(doc, f"Multispecies_Futures_Home_Print_{paper}_Instructions.pdf",
-                      f"Multispecies Futures - {paper} - Printing instructions and scale check",
+    target = save_pdf(doc, f"Co-Constructing_Realities_Home_Print_{paper}_Instructions.pdf",
+                      f"Co-Constructing Realities - {paper} - Printing instructions and scale check",
                       "Separate one-page home-print instructions with an exact 1-inch calibration square.")
     return {"filename": target.name, "paper": paper, "method": "instructions",
             "page_count": 1, "physical_sheets": 1, "calibration_square_pt": [72, 72],

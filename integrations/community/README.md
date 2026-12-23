@@ -1,8 +1,8 @@
-# Community preparation preview · v0.2.0
+# Community preparation preview · v0.2.1
 
-Open `Co-Constructing_Multispecies_Futures_Community_Prototype.html` in a browser. It is a self-contained preparation prototype, with no external dependencies, fonts, requests, accounts, upload endpoint, or persistent storage. It prepares local downloads only; it is not connected to an intake service. The matching website download is `site/downloads/Co-Constructing_Multispecies_Futures_Community_Preparation_v0.2.0.html`. The earlier v0.1.0 download is preserved unchanged. The Interactive Tool has its own version number.
+Open `Co-Constructing_Multispecies_Futures_Community_Prototype.html` in a browser. It is a self-contained preparation prototype, with no external dependencies, fonts, requests, accounts, upload endpoint, or persistent storage. It prepares local downloads only; it is not connected to an intake service. The matching website download is `site/downloads/Co-Constructing_Realities_Community_Preparation_v0.2.1.html`. The v0.1.0 and v0.2.0 downloads remain available under their original filenames. The Interactive Tool has its own version number.
 
-Version 0.2.0 adds workshop planning and facilitation inquiries alongside the existing example/image route. The draft revision is `workshop-intake-2026-10-20`; exported records use schema version `1.1`.
+Version 0.2.1 uses Co-Constructing Realities in the preview and exported files. It retains the example, workshop and facilitation routes from v0.2.0. The draft revision is `workshop-intake-2026-12-23`; exported records use schema version `1.1`.
 
 ## Working behavior
 
